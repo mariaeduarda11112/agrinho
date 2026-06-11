@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relocação de Resíduos de Agrotóxicos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #1b5e20;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 20px;
+        }
+        .formulario {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 400px;
+            margin: auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        .formulario input, .formulario button {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        .formulario button {
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        .formulario button:hover {
+            background-color: #1b5e20;
+        }
+        footer {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Relocação de Resíduos de Agrotóxicos</h1>
+        <p>Promovendo práticas seguras e sustentáveis</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#formulario">Cadastro</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="sobre">
+        <h2>Sobre o Projeto</h2>
+        <p>
+            A relocação de resíduos de agrotóxicos é essencial para evitar a contaminação do solo e da água,
+            protegendo a saúde humana e o meio ambiente. Este site tem como objetivo conscientizar e facilitar
+            o processo de coleta e destinação correta desses resíduos.
+        </p>
+    </section>
+
+    <section id="formulario">
+        <h2>Cadastro de Resíduos</h2>
+        <div class="formulario">
+            <label for="tipo">Tipo de Resíduo:</label>
+            <input type="text" id="tipo" placeholder="Ex: Embalagem, líquido, pó">
+
+            <label for="quantidade">Quantidade (kg):</label>
+            <input type="number" id="quantidade" placeholder="Digite a quantidade">
+
+            <button onclick="registrarResiduos()">Registrar</button>
+
+            <p id="mensagem"></p>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Email: contato@residuosagro.com.br</p>
+        <p>Telefone: (44) 99999-8888</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Projeto Sustentável - Relocação de Resíduos de Agrotóxicos</p>
+    </footer>
+
+    <script>
+        function registrarResiduos() {
+            const tipo = document.getElementById("tipo").value;
+            const quantidade = document.getElementById("quantidade").value;
+
+            if (tipo === "" || quantidade === "") {
+                document.getElementById("mensagem").innerText = "Por favor, preencha todos os campos.";
+                document.getElementById("mensagem").style.color = "red";
+            } else {
+                document.getElementById("mensagem").innerText = 
+                    "Resíduo registrado: " + tipo + " - " + quantidade + " kg.";
+                document.getElementById("mensagem").style.color = "green";
+            }
+        }
+    </script>
+</body>
+</html>
